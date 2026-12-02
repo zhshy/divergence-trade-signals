@@ -1,0 +1,478 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-02T15:10:29+08:00",
+  "session": "close",
+  "as_of": "2026-12-02",
+  "engine_version": "0.2.0",
+  "bar_status": "closed",
+  "timeframe": "day",
+  "data_source": "Tencent public ifzq daily K-line endpoint (unadjusted)",
+  "data_caveat": "Unadjusted prices may contain ex-dividend or split gaps.",
+  "watchlist": {
+    "file": "config/watchlist.json",
+    "sha256": "4d99404062e9ea3c854b1227587913a79a18cd10dfdb274f7745d55dfef7b118",
+    "source": "同花顺自选股截图 2026-11-17 10:40"
+  },
+  "summary": {
+    "total": 11,
+    "triggered": 0,
+    "waiting": 0,
+    "expired": 9,
+    "no_setup": 2,
+    "fresh": 11,
+    "stale_total": 11,
+    "authorized": false,
+    "headline": "没有标的走到触发这一步，今天不动"
+  },
+  "items": [
+    {
+      "code": "sz002938",
+      "name": "鹏鼎控股",
+      "market": "cn_a_stock",
+      "note": "PCB",
+      "as_of": "2026-12-02",
+      "last_close": 52.98,
+      "action": "WAIT",
+      "setup_type": null,
+      "setup_direction": null,
+      "setup_state": null,
+      "state_label": "无结构",
+      "entry_trigger": null,
+      "initial_stop": null,
+      "targets": [],
+      "targets_basis": null,
+      "rsi14": 49.57061606,
+      "volume_ratio": 1.03,
+      "returns_pct": {
+        "5d": 14.68,
+        "20d": 0.91,
+        "60d": -39.95
+      },
+      "support": 51.84,
+      "resistance": 53.5,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "cdad4c82f90f194a460ed348327592f5c3af84c7ba7cef066ef2ae62e71f4c52",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sh600487",
+      "name": "亨通光电",
+      "market": "cn_a_stock",
+      "note": "光通信/海缆",
+      "as_of": "2026-12-02",
+      "last_close": 43.26,
+      "action": "WAIT_DO_NOT_CHASE",
+      "setup_type": "regular_bullish",
+      "setup_direction": "long",
+      "setup_state": "ALREADY_TRIGGERED_DO_NOT_CHASE",
+      "state_label": "过期不追",
+      "entry_trigger": 36.95272,
+      "initial_stop": 33.87,
+      "targets": [
+        36.02684,
+        37.62666667
+      ],
+      "targets_basis": "current_timeframe_fallback",
+      "rsi14": 52.63623339,
+      "volume_ratio": 1.26,
+      "returns_pct": {
+        "5d": 26.49,
+        "20d": -0.6,
+        "60d": -35.76
+      },
+      "support": 40.92,
+      "resistance": 43.55,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "417f14183bc512dcd508ba91d422810b0b7bdd2a0f1d6078fe5c11c6607ebf79",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sz002428",
+      "name": "云南锗业",
+      "market": "cn_a_stock",
+      "note": "锗/小金属",
+      "as_of": "2026-12-02",
+      "last_close": 75.55,
+      "action": "WAIT_DO_NOT_CHASE",
+      "setup_type": "regular_bullish",
+      "setup_direction": "long",
+      "setup_state": "ALREADY_TRIGGERED_DO_NOT_CHASE",
+      "state_label": "过期不追",
+      "entry_trigger": 65.86728,
+      "initial_stop": 60.67,
+      "targets": [
+        64.24788,
+        66.90666667
+      ],
+      "targets_basis": "current_timeframe_fallback",
+      "rsi14": 54.13733965,
+      "volume_ratio": 1.01,
+      "returns_pct": {
+        "5d": 21.66,
+        "20d": 0.23,
+        "60d": -20.39
+      },
+      "support": 75.48,
+      "resistance": 80.84,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "f027be6cb95567f9c27948ddc0b68e661ae88e4af1504f57398fe444c7c4466b",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sh603993",
+      "name": "洛阳钼业",
+      "market": "cn_a_stock",
+      "note": "铜钴",
+      "as_of": "2026-12-02",
+      "last_close": 12.56,
+      "action": "WAIT_DO_NOT_CHASE",
+      "setup_type": "hidden_bearish",
+      "setup_direction": "short",
+      "setup_state": "ALREADY_TRIGGERED_DO_NOT_CHASE",
+      "state_label": "过期不追",
+      "entry_trigger": 14.04668,
+      "initial_stop": 14.38,
+      "targets": [
+        13.84666,
+        13.45666667
+      ],
+      "targets_basis": "current_timeframe_fallback",
+      "rsi14": 42.62109418,
+      "volume_ratio": 1.01,
+      "returns_pct": {
+        "5d": 8.28,
+        "20d": -9.64,
+        "60d": -34.1
+      },
+      "support": 12.24,
+      "resistance": 13.73,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "38850e1075f1f05fc027c847c28f6cedee0c68b2998d7b2e27f43647877e8fcc",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sh588000",
+      "name": "科创50ETF华夏",
+      "market": "cn_a_etf",
+      "note": "科创板宽基",
+      "as_of": "2026-12-02",
+      "last_close": 1.477,
+      "action": "WAIT_DO_NOT_CHASE",
+      "setup_type": "regular_bullish",
+      "setup_direction": "long",
+      "setup_state": "ALREADY_TRIGGERED_DO_NOT_CHASE",
+      "state_label": "过期不追",
+      "entry_trigger": 1.25368,
+      "initial_stop": 1.213,
+      "targets": [
+        1.306658,
+        1.369
+      ],
+      "targets_basis": "current_timeframe_fallback",
+      "rsi14": 58.45002723,
+      "volume_ratio": 1.13,
+      "returns_pct": {
+        "5d": 17.78,
+        "20d": 10.22,
+        "60d": -15.11
+      },
+      "support": 1.425,
+      "resistance": 1.503,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "6034c8cd76fd872f4b0208cc0871722b7c74c987bf3e09bc039e1f0d09c0c004",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sz159246",
+      "name": "创业板人工智能ETF富国",
+      "market": "cn_a_etf",
+      "note": "AI 主题",
+      "as_of": "2026-12-02",
+      "last_close": 0.856,
+      "action": "WAIT_DO_NOT_CHASE",
+      "setup_type": "regular_bullish",
+      "setup_direction": "long",
+      "setup_state": "ALREADY_TRIGGERED_DO_NOT_CHASE",
+      "state_label": "过期不追",
+      "entry_trigger": 0.725864,
+      "initial_stop": 0.663,
+      "targets": [
+        0.758568,
+        0.82233333
+      ],
+      "targets_basis": "current_timeframe_fallback",
+      "rsi14": 53.66201817,
+      "volume_ratio": 1.19,
+      "returns_pct": {
+        "5d": 21.07,
+        "20d": 4.14,
+        "60d": -26.46
+      },
+      "support": 0.757,
+      "resistance": 0.897,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "5a8a515f72ce4b1099f691645e765b8f31a36746224ee0cd3a9d0d5e9a8a7c6a",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sh600030",
+      "name": "中信证券",
+      "market": "cn_a_stock",
+      "note": "券商",
+      "as_of": "2026-12-02",
+      "last_close": 25.7,
+      "action": "WAIT_DO_NOT_CHASE",
+      "setup_type": "regular_bullish",
+      "setup_direction": "long",
+      "setup_state": "ALREADY_TRIGGERED_DO_NOT_CHASE",
+      "state_label": "过期不追",
+      "entry_trigger": 24.81296,
+      "initial_stop": 24.6,
+      "targets": [
+        24.93852,
+        25.18333333
+      ],
+      "targets_basis": "current_timeframe_fallback",
+      "rsi14": 52.34752946,
+      "volume_ratio": 1.28,
+      "returns_pct": {
+        "5d": 3.63,
+        "20d": -0.85,
+        "60d": -8.28
+      },
+      "support": 25.63,
+      "resistance": 26.04,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "49b59365407f002710a3a45e9a26b57f4d46855bf44e51b959cab83f80241021",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sz002815",
+      "name": "崇达技术",
+      "market": "cn_a_stock",
+      "note": "PCB",
+      "as_of": "2026-12-02",
+      "last_close": 18.81,
+      "action": "WAIT_DO_NOT_CHASE",
+      "setup_type": "regular_bullish",
+      "setup_direction": "long",
+      "setup_state": "ALREADY_TRIGGERED_DO_NOT_CHASE",
+      "state_label": "过期不追",
+      "entry_trigger": 13.95816,
+      "initial_stop": 12.99,
+      "targets": [
+        14.55092,
+        15.70666667
+      ],
+      "targets_basis": "current_timeframe_fallback",
+      "rsi14": 62.58095585,
+      "volume_ratio": 1.63,
+      "returns_pct": {
+        "5d": 35.62,
+        "20d": 22.3,
+        "60d": 29.72
+      },
+      "support": 16.16,
+      "resistance": 18.87,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "85691efb04c1862f8229e9ada682f39b30909a540469d12e37d57028076e778b",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sz000823",
+      "name": "超声电子",
+      "market": "cn_a_stock",
+      "note": "PCB/覆铜板",
+      "as_of": "2026-12-02",
+      "last_close": 24.15,
+      "action": "WAIT",
+      "setup_type": null,
+      "setup_direction": null,
+      "setup_state": null,
+      "state_label": "无结构",
+      "entry_trigger": null,
+      "initial_stop": null,
+      "targets": [],
+      "targets_basis": null,
+      "rsi14": 65.44120686,
+      "volume_ratio": 1.35,
+      "returns_pct": {
+        "5d": 25.0,
+        "20d": 35.22,
+        "60d": 56.72
+      },
+      "support": 22.03,
+      "resistance": 27.18,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "c165e72d93a6d250a8c812bd356ad6d44b80af418aaf7be7e250161bf786ceb3",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sz000657",
+      "name": "中钨高新",
+      "market": "cn_a_stock",
+      "note": "钨",
+      "as_of": "2026-12-02",
+      "last_close": 39.23,
+      "action": "WAIT_DO_NOT_CHASE",
+      "setup_type": "regular_bullish",
+      "setup_direction": "long",
+      "setup_state": "ALREADY_TRIGGERED_DO_NOT_CHASE",
+      "state_label": "过期不追",
+      "entry_trigger": 34.6796,
+      "initial_stop": 32.05,
+      "targets": [
+        36.3002,
+        39.46
+      ],
+      "targets_basis": "current_timeframe_fallback",
+      "rsi14": 51.11087599,
+      "volume_ratio": 1.34,
+      "returns_pct": {
+        "5d": 21.83,
+        "20d": 0.0,
+        "60d": -37.06
+      },
+      "support": 38.58,
+      "resistance": 43.16,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "66057b0f91014d9177644db4abe85f23a1f71f12c28ac8b5a36d23b014905879",
+      "strategy_version": "0.2.0"
+    },
+    {
+      "code": "sz002971",
+      "name": "和远气体",
+      "market": "cn_a_stock",
+      "note": "工业气体",
+      "as_of": "2026-12-02",
+      "last_close": 33.88,
+      "action": "WAIT_DO_NOT_CHASE",
+      "setup_type": "regular_bullish",
+      "setup_direction": "long",
+      "setup_state": "ALREADY_TRIGGERED_DO_NOT_CHASE",
+      "state_label": "过期不追",
+      "entry_trigger": 29.96612,
+      "initial_stop": 27.91,
+      "targets": [
+        31.23194,
+        33.7
+      ],
+      "targets_basis": "current_timeframe_fallback",
+      "rsi14": 52.07912914,
+      "volume_ratio": 1.06,
+      "returns_pct": {
+        "5d": 20.48,
+        "20d": -1.88,
+        "60d": -22.49
+      },
+      "support": 33.63,
+      "resistance": 33.95,
+      "execution_blockers": [],
+      "strategic_authorization": "NOT_AUTHORIZED",
+      "warnings": [
+        "Signals are rule outputs, not guaranteed predictions; divergence can persist in a strong trend.",
+        "MACD and RSI are correlated price-derived confirmations, not independent evidence.",
+        "Check the listed higher-timeframe support/resistance before treating a setup as location-confirmed.",
+        "No higher-timeframe CSV supplied; targets use a clearly marked current-timeframe fallback.",
+        "Short entries are disabled for this market profile; bearish divergence is exit/reduce information only."
+      ],
+      "input_sha256": "61521683595a30e1156c97171ac55c7c34db220bc286e3cb2827582ee4189562",
+      "strategy_version": "0.2.0"
+    }
+  ],
+  "context_items": [
+    {
+      "code": "886084",
+      "name": "光纤概念",
+      "market": null,
+      "role": "context",
+      "note": "同花顺概念指数，腾讯日线接口无该代码，仅作板块情绪参考，不产生技术信号"
+    }
+  ],
+  "limitations": [
+    "技术状态不构成战略授权或下单指令。",
+    "A 股 T+1，且裸卖空不可行。",
+    "未提供更高周期数据，目标价为当前周期回退值。",
+    "无结构不等于预测价格不动。"
+  ]
+}
