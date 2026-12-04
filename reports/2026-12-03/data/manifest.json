@@ -1,0 +1,100 @@
+{
+  "source": "Tencent public ifzq daily K-line endpoint (unadjusted)",
+  "endpoint": "https://web.ifzq.gtimg.cn/appstock/app/kline/kline",
+  "fetched_at": "2026-12-03T03:35:21.087132+00:00",
+  "requested_start": "2024-06-16",
+  "requested_end": "2026-12-03",
+  "as_of": "2026-12-03",
+  "adjustment": "none",
+  "caveat": "Unadjusted prices may contain ex-dividend or split gaps.",
+  "symbols": {
+    "sz002938": {
+      "file": "sz002938.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 53.54,
+      "sha256": "2a5b6c84bd2713872439b0082f80107ab4facdfea91773d5de212bb0c3c268ab"
+    },
+    "sh600487": {
+      "file": "sh600487.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 43.17,
+      "sha256": "57a3f02f3af1ddf6218ea32217bacc91d6f8d7ed654f5be41c0e2a87006dc8cf"
+    },
+    "sz002428": {
+      "file": "sz002428.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 77.03,
+      "sha256": "3f30437c1bcb196a1c65da7df6128c43fb314ed8493e83ed6c25bafbffeae1b0"
+    },
+    "sh603993": {
+      "file": "sh603993.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 12.61,
+      "sha256": "7057b2462043b76a1b0009f070bcd34189e6b417f3a9e64d6b357932677817e1"
+    },
+    "sh588000": {
+      "file": "sh588000.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 1.47,
+      "sha256": "856f91a5d1ba43a1c9b2838549a78535c907f6b6c7eb887b6c3f281e5e8fd740"
+    },
+    "sz159246": {
+      "file": "sz159246.csv",
+      "rows": 341,
+      "first": "2025-07-10",
+      "last": "2026-12-03",
+      "last_close": 0.857,
+      "sha256": "fe1fe3e1aafec2e983a30049533272c5a0c57e6d610bdf829454ae896a8a7f1b"
+    },
+    "sh600030": {
+      "file": "sh600030.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 25.54,
+      "sha256": "000a2ef9b6bfc03375adf2ab5e307530cb3f4339393159ec57dffc6a24852275"
+    },
+    "sz002815": {
+      "file": "sz002815.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 18.35,
+      "sha256": "4b676f973a1cf8e03693732c8dfddea1162c23c879138f4f76e36702323f2f60"
+    },
+    "sz000823": {
+      "file": "sz000823.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 22.79,
+      "sha256": "008f08416411a07e759290246df8365c8e2c75bb6c4ec22e9dd98564d8b8a011"
+    },
+    "sz000657": {
+      "file": "sz000657.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 39.35,
+      "sha256": "d2e0385502d62af91750eee1cde57e342dcf3c07a4b40a28670d4e73bdf9a2ac"
+    },
+    "sz002971": {
+      "file": "sz002971.csv",
+      "rows": 401,
+      "first": "2025-04-11",
+      "last": "2026-12-03",
+      "last_close": 37.27,
+      "sha256": "6bd1fc25b47e81209827b060b108e81374d55bfc48990c0ec8e69dba092300fe"
+    }
+  }
+}
