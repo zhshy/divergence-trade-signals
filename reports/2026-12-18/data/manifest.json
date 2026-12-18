@@ -1,7 +1,7 @@
 {
   "source": "Tencent public ifzq daily K-line endpoint (unadjusted)",
   "endpoint": "https://web.ifzq.gtimg.cn/appstock/app/kline/kline",
-  "fetched_at": "2026-12-18T03:36:25.399372+00:00",
+  "fetched_at": "2026-12-18T07:11:07.270871+00:00",
   "requested_start": "2024-07-01",
   "requested_end": "2026-12-18",
   "as_of": "2026-12-18",
@@ -13,88 +13,88 @@
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 46.28,
-      "sha256": "017014c5dfe4c134f61763489d992e236aea21c410c82e9d6c9276d0ca837561"
+      "last_close": 45.71,
+      "sha256": "d393cd1397bd4c74d88485115b9cc9e7d684122f102389d11467cc3a785c6398"
     },
     "sh600487": {
       "file": "sh600487.csv",
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 38.7,
-      "sha256": "611bb3283e12d24c46848f8ca5b337ee0e97f7ff4cb57df1700b75711080b742"
+      "last_close": 38.37,
+      "sha256": "753290d7152a506a696d1193a6a230bb167925c0d798228aee2a7cebd36722aa"
     },
     "sz002428": {
       "file": "sz002428.csv",
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 70.22,
-      "sha256": "4c5a3d63b80d73755b3df313fde586be5433661798566eadae7a21cbaa367845"
+      "last_close": 69.19,
+      "sha256": "f0f2e8dfda31613bc714088bd2b06ebc2609ba4c4b4cd1144a54710076e9497d"
     },
     "sh603993": {
       "file": "sh603993.csv",
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 12.49,
-      "sha256": "860f1b4a7f3a21ee8485239b386811fe4384332063f283f41200c403133277c4"
+      "last_close": 12.53,
+      "sha256": "1afe90cd16d77c16eea05c5d632697894dd912a079d2f99f9c2e2ea532e56268"
     },
     "sh588000": {
       "file": "sh588000.csv",
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 1.426,
-      "sha256": "787ac97b6848fc00e2d7c95c362d7bb0b517ee0207eaaed0e111ddae2adbdfba"
+      "last_close": 1.416,
+      "sha256": "dba0f4d681f6dda3e58800edd651ca1ddd7bfeccbb6a66114ddc0bf9c9c4f60f"
     },
     "sz159246": {
       "file": "sz159246.csv",
       "rows": 352,
       "first": "2025-07-10",
       "last": "2026-12-18",
-      "last_close": 0.801,
-      "sha256": "fc73999a9ef61112c0e1adefa9b31770557448dd2128e0dfdcf24ba80889847f"
+      "last_close": 0.791,
+      "sha256": "72be343759d06aab4be0f94b47e60e68c2ee7c294c7dd423e1e8259ccdcd9ff4"
     },
     "sh600030": {
       "file": "sh600030.csv",
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 25.17,
-      "sha256": "da03bec53db34167fcc58d21972aa5dddcd6a3180c8c580acf592dfb84730000"
+      "last_close": 25.15,
+      "sha256": "10088efa6a88d2a5150db64df0b7a87b3f006b696f7c2ee13359b21f0f75fca0"
     },
     "sz002815": {
       "file": "sz002815.csv",
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 16.06,
-      "sha256": "18fd1d06776fb988945fdc93f897a8e2b5b5f240ac19b03ddba2131a24f47276"
+      "last_close": 15.84,
+      "sha256": "675803372577f0c52cd6914d34aef79043f2df650529ef32c15b8fe2c348e447"
     },
     "sz000823": {
       "file": "sz000823.csv",
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 20.41,
-      "sha256": "359dc76c650b03bc70f5f9b68b7220a6f7f191e63ab838e5a47bbaa9391e07cf"
+      "last_close": 20.1,
+      "sha256": "ac1ee98a060fd2a622b008cf53357aac0e81ee7a4b95a297f5f58c6ce08c55c9"
     },
     "sz000657": {
       "file": "sz000657.csv",
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 36.18,
-      "sha256": "177e0ee7143da80e2802a631f03cd2b35c753cdab680bbfd019a2ab6d01dd568"
+      "last_close": 35.98,
+      "sha256": "bfba2b7e5ab0286ac3e3c9345eac9cbdb392a1858c24a9ae520c46974bb470f5"
     },
     "sz002971": {
       "file": "sz002971.csv",
       "rows": 401,
       "first": "2025-04-28",
       "last": "2026-12-18",
-      "last_close": 33.61,
-      "sha256": "f0f8daf1b289d53ac6a1ab054700a83a05971ca9d82e964fe5d01c2e90d06772"
+      "last_close": 33.1,
+      "sha256": "3bfe3016195b18c966edb4166e5708f2dcdb22c26d678430dfd0a4dcc00b5c03"
     }
   }
 }
